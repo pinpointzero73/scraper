@@ -74,7 +74,7 @@ async def enqueue_job(
         return job_id
 
     finally:
-        await redis_client.close()
+        await redis_client.aclose()
 
 
 def main():
